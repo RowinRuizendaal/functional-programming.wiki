@@ -1,2 +1,2 @@
  ### ** Intro **
-* 📰 [Assignment briefing](https://github.com/RowinRuizendaal/functional-programming/wiki/briefing/briefing)
+* 📰 [Assignment briefing](https://github.com/RowinRuizendaal/functional-programming/wiki/briefing)
