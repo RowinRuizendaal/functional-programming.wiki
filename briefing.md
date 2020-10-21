@@ -2,7 +2,7 @@
 
 ### Short description
 
-The assignment is to filter and find connections with different datasets where 'parking' (cars) is the middle word for each of these datasets, one head question can be answered by the datasets. The main goal of this assignment is to link interesting links with each other and to filter data out of the available datasets
+The assignment is to filter and find connections with different datasets where 'parking' (cars) is the middle word for each of these datasets, one head question can be answered by the datasets. The main goal of this assignment is to link interesting links with each other and to filter data out of the avaible datasets
 
 
 ### Questions
@@ -18,3 +18,5 @@ Diffrent type of cars are parking where
 Peak times of diffrent parking spot
 
 Electric cars parking vs gasoline cars parking in or outside the city
+
+Most famous parking spots (least spots troughout the day)
