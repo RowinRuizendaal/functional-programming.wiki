@@ -67,4 +67,10 @@ app.get('/oogkleur', (req, res) => {
  - Map instead of a for loop
  - If the current hex value doesnt have a # before it, it is added
  - If the hexcode contains a space remove that space so it is a failed color
- - return all values and make it in a json file 
+ - return all values and make it in a json file
+
+
+**Check check double check**
+To make sure that everything should be fine as it should, i made a script in codepen to see if all the hex colors are valid, you can check this one out by yourself at the following link:
+
+[Codepen](https://codepen.io/ruizenr1/pen/NWrReLX)
