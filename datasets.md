@@ -73,6 +73,6 @@ app.get('/oogkleur', (req, res) => {
 **Check check double check**
 To make sure that everything should be fine as it should, i made a script in codepen to see if all the hex colors are valid, you can check this one out by yourself at the following link:
 
-![codepen](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/database-access.png)
+![codepen](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/codepen.PNG)
 
 [Codepen](https://codepen.io/ruizenr1/pen/NWrReLX)
