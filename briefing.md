@@ -11,3 +11,10 @@ is it easier to park in Amsterdam than in ...Fill in the blanks...
 
 Is there a difference between paying for your parking spot in The Netherlands?
 
+From the cheapeast parking spots to the more expensive ones
+
+Diffrent type of cars are parking where
+
+Peak times of diffrent parking spot
+
+Electric cars parking vs gasoline cars parking in or outside the city
