@@ -1,6 +1,6 @@
 ### Functional programming
 
-Functional programming (FP) is the process of building software by composing pure functions, avoiding shared state, mutable data, and side effect. Functional programming is declarative rather than imperative, and application state flows through pure functions. Contrast with object oriented programming, where applications state is usally shared and colocated with methods in objects.
+Functional programming (FP) is the process of building software by composing pure functions, avoiding shared state, mutable data, and side effects. Functional programming is declarative rather than imperative, and the application state flows through pure functions. Contrast with object-oriented programming, where applications state is usually shared and colocated with methods in objects.
 
 * Pure functions
 * Function composition
@@ -59,7 +59,7 @@ console.log(y.val); // 5
 An immutable object is an object that can't be modified after it's created. Conversely, a mutable object is any object which can be modified after it's created.
 
 
-Immutable objects can’t be changed at all. You can make a value truly immutable by deep freezing the object. JavaScript has a method that freezes an object one-level deep:
+Immutable objects can’t be changed at all. You can make a value truly immutable by deep-freezing the object. JavaScript has a method that freezes an object one-level deep:
 
 ```js
 const a = Object.freeze({
@@ -69,7 +69,7 @@ const a = Object.freeze({
 });
 
 a.foo = 'Goodbye';
-// Error: Cannot assign to read only property 'foo' of object Object
+// Error: Cannot assign to read-only property 'foo' of object Object
 ```
 
 But frozen objects are only superficially immutable. For example, the following object is mutable:
@@ -88,7 +88,7 @@ console.log(`${ a.foo.greeting }, ${ a.bar }${a.baz}`);
 
 ### Side effects
 
-A side effect is any application state change that is observable outside the called function other than its return value. Side effects include:
+A side effect is an application state change that is observable outside the called function other than its return value. Side effects include:
 
 * Modifying any external variable or object property
 * Logging to the console
@@ -118,7 +118,8 @@ The map() method creates a new array by calling the callback function provided a
 
 ```js
 const arr1 = [1, 2, 3];
-const arr2 = [];for(let i = 0; i < arr1.length; i++) {
+const arr2 = [];
+for(let i = 0; i < arr1.length; i++) {
   arr2.push(arr1[i] * 2);
 }// prints [ 2, 4, 6 ]
 console.log(arr2);
@@ -173,7 +174,7 @@ console.log(fullAge);
 
 ### Array.prototype.reduce
 
-The reduce method executes the callback function on each member of the calling array which results in a single output value. The reduce method accepts two parameters: 1) The reducer function (callback), 2) and an optional initialValue.
+The reduce method executes the callback function on each member of the calling array which results in single output value. The reduce method accepts two parameters: 1) The reducer function (callback), 2), and an optional initialValue.
 
 ### without
 
