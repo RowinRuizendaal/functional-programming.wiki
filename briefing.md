@@ -1,22 +1,33 @@
 ## Volkskrant assignment 
 
+
+### client
+
+The client is the Dutch newpaper company called : [Volkskrant](https://www.volkskrant.nl/), volkskrant is searching for interesting insights, or intreseting combinations of the provided datasets that can be visualised. So the dataset makes sence for everyone that is visiting the website. 
+
 ### Short description
+
+For the volkskrant we are having a lookin into the RDW datasets that are providedm to find interesting insights for a potential article about parking, where it is all about cars.
 
 The assignment is to filter and find connections with different datasets where 'parking' (cars) is the middle word for each of these datasets, one head question can be answered by the datasets. The main goal of this assignment is to link interesting links with each other and to filter data out of the available datasets
 
 
+### Resources
+
+* [Tech-track](https://cmda-tt.github.io/course-20-21/resources/)
+* [Examples](https://cmda-tt.github.io/course-20-21/examples/)
+* [RDW datasets](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official)
+* [API docs](https://nationaalparkeerregister.nl/fileadmin/files/Open_Parkeerdata/Beschrijving_dataset_statische_parkeergegevens.pdf)
+* [Codepen example](https://codepen.io/Razpudding/full/Keygge)
+
 ### Questions
 
-is it easier to park in Amsterdam than in ...Fill in the blanks...
+To contiune working with the RDW datasets, asking questions about the dataset can be handy since we will be able to get the needed data that we need, and make a visualisation about the topic.
 
-Is there a difference between paying for your parking spot in The Netherlands?
+* How many capacity does a parking garage have (based on city)
+* Where can you park your car if you have an electric car (based on city, spots for electric cars)
+* Where are the most expensive spots to park at
 
-From the cheapest parking spots to the more expensive ones
 
-Different type of cars are parking where
 
-Peak times of different parking spot
 
-Electric cars parking vs gasoline cars parking in or outside the city
-
-Most famous parking spots (least spots throughout the day)
