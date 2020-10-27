@@ -27,6 +27,7 @@ To continue working with the RDW datasets, asking questions about the dataset ca
 * How many capacities does a parking garage have (based on the city)
 * Where can you park your car if you have an electric car (based on city, spots for electric cars)
 * Where are the most expensive spots to park at
+* Where can you pay by card/cash
 
 
 
