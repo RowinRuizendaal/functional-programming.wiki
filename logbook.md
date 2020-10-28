@@ -38,3 +38,52 @@
 
 * Watched Laurens with the livecode sessions where he explained some basic code principles such as async, await & promises
 * Refactoring my code, and made multiple functions where I can select data with and a function that makes it possible to get multiple columns
+
+###### **28-10-2020 - Peer-feedback & live coding **
+
+* Watched Robert giving a live coding session with modules, that you can use to split up code, to keep your code much cleaner and to recall functions that you've made
+* Giving feedback to Sam & Ralf about their repro
+    - Do you understand the research question in the Readme?
+    - Create an issue on the repo in which you describe which (sub)questions the research question you reviewed raises to you.
+    - Describe in the same issue what data this person could use even more in this question
+
+Got feedback from Ralf & Sam
+
+Ralf:
+```
+Research question: How can you pay at a specific parking garage? Research question is very clear and nice and broad. So you can go in all directions with this question.
+What do you want to know more about specifically? I would choose a direction (focus) within your question, because then you can work towards that more 👍
+
+(Sub) Questions that your research question raises for me:
+
+    - Are there parking areas where you can pay with cryptocoins?
+    - How far apart are the payment terminals in a particular parking area?
+    - Are the payment machines wheelchair-proof (height of machines)?
+    - Where can you still pay with cash at a payment terminal?
+    - How are the payment methods (cash, pin) distributed throughout the city? Center more pin options than outside the center?
+
+Data you could still use:
+    Location of payment terminals (I don't know if this data is there?)
+    Prices per parking area (-> does the area (center, A'dam East) influence this?)
+
+```
+
+Sam:
+```
+One of your questions is by which garages you can pay by card in 2020, are you also going to look for data before 2020 to see if there is an increase in places where you can only pay by card.
+
+Maybe there are some rare or weird payment methods for parking garages interesting to note.
+
+Datasets needed
+
+I think you have all the essential data you need. Maybe you can find some more interesting variables related to payment and money.  Like in this dataset there is information about how expensive parking is: 
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg
+
+Assumptions
+
+Some assumptions I made when reading:
+
+    - There are more places where you can only pay by card than by cash
+    - Parking spots closer to the city centre have more payment options and are more expensive than ones further away
+
+```
