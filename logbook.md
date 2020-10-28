@@ -2,7 +2,7 @@
 
 ###### **19-10-2020 - Kickoff Tech Track**
 
-* Started to make this wiki with a empty sidebar and setup
+* Started to make this wiki with an empty sidebar and setup
 * Started to make a local NodeJS server to play with the survey data
 * Quick insight into the RDW datasets
 
@@ -10,38 +10,38 @@
 
 * Started to make this wiki for documentation
 * Started to make a debrief of the assignment
-* Further research of the avaiable datasets
+* Further research of the available datasets
 * Started to clean up the survey data
 
 ###### **21-10-2020 - Practice day, cleaning up**
 
 * Livecode session with Laurens about functional programming (FD)
-* Started to refactor my code with the new insights of the livecode session
+* Started to refactor my code with the new insights of the LiveCode session
 
 ###### **22-10-2020 - Looking for interesting insights **
 
 * Scanning each dataset provided by the RDW about parking (cars)
-* Thinking about questions that I can ask with the provided datasets to make a visualisation about
-* Looking up more information about functional programming to get a idea of what I can improve about my code
+* Thinking about questions that I can ask with the provided datasets to make a visualization about
+* Looking up more information about functional programming to get an idea of what I can improve about my code
 
 ###### **23-10-2020 - Coaching session **
 
-* Talked to Danny about my progress, He thought I was well on the way with my wiki, and gave me the advice to not refactor my code that many times since I don't really have time to get in touch with the other datasets for higher difficuly. Also He gave me the advice to splits up my code, which I totally forgot to do :(
+* Talked to Danny about my progress, He thought I was well on the way with my wiki, and gave me the advice to not refactor my code that many times since I don't really have time to get in touch with the other datasets for higher difficulty. Also, He gave me the advice to splits up my code, which I totally forgot to do :(
 
 ###### **26-10-2020 - Group Brainstorm **
 
 * Together with my support group (5), we brainstormed about concept ideas and made a mindmap about this.
 * Thinking about my research questions, and made a start with programming with the RDW datasets
-* Started to make javscript functions that I can use throughout the whole project
+* Started to make javascript functions that I can use throughout the whole project
 
 ###### **27-10-2020 - Group Brainstorm **
 
-* Watched Laurens with the livecode sessions where he explained some basic code principles such as async, await & promises
+* Watched Laurens with the LiveCode sessions where he explained some basic code principles such as async, await & promises
 * Refactoring my code, and made multiple functions where I can select data with and a function that makes it possible to get multiple columns
 
 ###### **28-10-2020 - Peer-feedback & live coding **
 
-* Watched Robert giving a live coding session with modules, that you can use to split up code, to keep your code much cleaner and to recall functions that you've made
+* Watched Robert giving a live coding session with modules, that you can use to split up code, to keep your code much cleaner, and to recall functions that you've made
 * Giving feedback to Sam & Ralf about their repro
     - Do you understand the research question in the Readme?
     - Create an issue on the repo in which you describe which (sub)questions the research question you reviewed raises to you.
@@ -51,12 +51,12 @@ Got feedback from Ralf & Sam
 
 Ralf:
 ```
-Research question: How can you pay at a specific parking garage? Research question is very clear and nice and broad. So you can go in all directions with this question.
-What do you want to know more about specifically? I would choose a direction (focus) within your question, because then you can work towards that more 👍
+Research question: How can you pay at a specific parking garage? The research question is very clear and nice and broad. So you can go in all directions with this question.
+What do you want to know more about specifically? I would choose a direction (focus) within your question because then you can work towards that more 👍
 
 (Sub) Questions that your research question raises for me:
 
-    - Are there parking areas where you can pay with cryptocoins?
+    - Are there parking areas where you can pay with crypto coins?
     - How far apart are the payment terminals in a particular parking area?
     - Are the payment machines wheelchair-proof (height of machines)?
     - Where can you still pay with cash at a payment terminal?
@@ -84,8 +84,8 @@ Assumptions
 Some assumptions I made when reading:
 
     - There are more places where you can only pay by card than by cash
-    - Parking spots closer to the city centre have more payment options and are more expensive than ones further away
+    - Parking spots closer to the city center have more payment options and are more expensive than ones further away
 
 ```
 
-After I got this feedback, I changed my work based on the provided feedback, I made sub questions, made an adjustment in my assumptions 
+After I got this feedback, I changed my work based on the provided feedback, I made sub-questions, made an adjustment in my assumptions 
