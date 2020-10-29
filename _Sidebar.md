@@ -7,6 +7,8 @@
 
  ### **Datasets**
 * 📊 [Datavisualisation dataset cleanup](https://github.com/RowinRuizendaal/functional-programming/wiki/datasets)
+* 📈 [RDW dataset](https://github.com/RowinRuizendaal/functional-programming/wiki/RDW-dataset) 
+* 🔧 [Transform data](https://github.com/RowinRuizendaal/functional-programming/wiki/transform-data)
 
  ### **Logbook**
 * 📔 [Logbook](https://github.com/RowinRuizendaal/functional-programming/wiki/logbook)
