@@ -1,4 +1,4 @@
-## color of the student eyes
+## color of the student's eyes
 
 
 ### Attempt 1:
@@ -137,13 +137,14 @@ router.get('/oogkleur', (req, res) => {
 
  - Filter provides me that I only get the values that match with the hex color code
  - Map instead of a for loop
- - If the current hex value doesnt have a # before it, it is added
- - If the hexcode contains a space remove that space so it is a failed color
- - return all values and make it in a json file
+ - If the current hex value doesn't have a # before it, it is added
+ - If the hex code contains space remove that space so it is a failed color
+ - return all values and make it in a JSON file
 
 
 **Check check double check**
-To make sure that everything should be fine as it should, i made a script in codepen to see if all the hex colors are valid, you can check this one out by yourself at the following link:
+
+To make sure that everything should be fine as it should, I made a script in codepen to see if all the hex colors are valid, you can check this one out by yourself at the following link:
 
 ![codepen](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/codepen.PNG)
 
