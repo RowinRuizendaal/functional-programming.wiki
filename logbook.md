@@ -18,28 +18,28 @@
 * Livecode session with Laurens about functional programming (FD)
 * Started to refactor my code with the new insights of the LiveCode session
 
-###### **22-10-2020 - Looking for interesting insights **
+###### **22-10-2020 - Looking for interesting insights**
 
 * Scanning each dataset provided by the RDW about parking (cars)
 * Thinking about questions that I can ask with the provided datasets to make a visualization about
 * Looking up more information about functional programming to get an idea of what I can improve about my code
 
-###### **23-10-2020 - Coaching session **
+###### **23-10-2020 - Coaching session**
 
 * Talked to Danny about my progress, He thought I was well on the way with my wiki, and gave me the advice to not refactor my code that many times since I don't really have time to get in touch with the other datasets for higher difficulty. Also, He gave me the advice to splits up my code, which I totally forgot to do :(
 
-###### **26-10-2020 - Group Brainstorm **
+###### **26-10-2020 - Group Brainstorm**
 
 * Together with my support group (5), we brainstormed about concept ideas and made a mindmap about this.
 * Thinking about my research questions, and made a start with programming with the RDW datasets
 * Started to make javascript functions that I can use throughout the whole project
 
-###### **27-10-2020 - Group Brainstorm **
+###### **27-10-2020 - Group Brainstorm**
 
 * Watched Laurens with the LiveCode sessions where he explained some basic code principles such as async, await & promises
 * Refactoring my code, and made multiple functions where I can select data with and a function that makes it possible to get multiple columns
 
-###### **28-10-2020 - Peer-feedback & live coding **
+###### **28-10-2020 - Peer-feedback & live coding**
 
 * Watched Robert giving a live coding session with modules, that you can use to split up code, to keep your code much cleaner, and to recall functions that you've made
 * Giving feedback to Sam & Ralf about their repro
@@ -88,4 +88,20 @@ Some assumptions I made when reading:
 
 ```
 
-After I got this feedback, I changed my work based on the provided feedback, I made sub-questions, made an adjustment in my assumptions 
+After I got this feedback, I changed my work based on the provided feedback, I made sub-questions, made an adjustment in my assumptions.
+
+###### **29-10-2020 - PeerReview**
+
+* Got a guest lecture from Serena, about data that is being processed at the Volkskrant and how to make the vizualisations with a sort of python
+* Got some tips from Serena about where to search for other datasets, and how to work with them
+* Peer review from Ralf
+
+Feedback from Ralf that I was missing:
+
+```js
+- Beschrijf je concept, wat wil je maken?
+- Waar zijn je gebruikte bronnen en credits to?
+- Waar is het transforming process ?
+```
+
+Full issue is [here](https://github.com/RowinRuizendaal/functional-programming/issues/3)
