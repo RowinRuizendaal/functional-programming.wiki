@@ -15,11 +15,11 @@ Functional programming (FP) is the process of building software by composing pur
 
 ### Function composition
 
-is the process of combining two or more functions in order to produce a new function or perform some computations. For example, the composition f . g is equivalent to f(g(x)) in javascript.
+is the process of combining two or more functions in order to produce a new function or perform some computations. For example, composition f. g is equivalent to f(g(x)) in javascript.
 
 ### Shared state
 
-Shared state is any variable, object, or memort space that exist in a shared scope, or as the property of an object being passed between scopes. A shared scope can include global scope or close scopes, Often, in object oriented programming, object are shared between scoped by adding properties to other object.
+A shared state is any variable, object, or memory space that exist in a shared scope, or as the property of an object being passed between scopes. A shared scope can include global scope or close scopes, Often, in object-oriented programming, objects are shared between scoped by adding properties to other objects.
 
 ```js
 // With shared state, the order in which function calls are made
@@ -102,14 +102,14 @@ A side effect is an application state change that is observable outside the call
 
 ### High order functions
 
-High order functions are functions that operate on other fucnctions either by taking them as arugments or by returning them, in simple words, A Higher-order function is a function that receives a function as an argument or returns the function as output.
+High order functions are functions that operate on other functions either by taking them as arguments or by returning them, in simple words, A Higher-order function is a function that receives a function as an argument or returns the function as output.
 
 * Array.prototype.map
 * Array.prototype.filter
 * Array.prototype.reduce
 
 
-### Array.prototypee.map
+### Array.prototype.map
 
 The map() method creates a new array by calling the callback function provided as an argument on every element in the input array. The map() method will take every returned value from the callback function and creates a new array using those values.
 
@@ -174,7 +174,7 @@ console.log(fullAge);
 
 ### Array.prototype.reduce
 
-The reduce method executes the callback function on each member of the calling array which results in single output value. The reduce method accepts two parameters: 1) The reducer function (callback), 2), and an optional initialValue.
+The reduced method executes the callback function on each member of the calling array which results in single output value. The reduce method accepts two parameters: 1) The reducer function (callback), 2), and an optional initialValue.
 
 ### without
 
