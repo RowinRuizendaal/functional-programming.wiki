@@ -92,7 +92,7 @@ After I got this feedback, I changed my work based on the provided feedback, I m
 
 ###### **29-10-2020 - PeerReview**
 
-* Got a guest lecture from Serena, about data that is being processed at the Volkskrant and how to make the vizualisations with a sort of python
+* Got a guest lecture from Serena, about data that is being processed at the Volkskrant and how to make the visualizations with a sort of python
 * Got some tips from Serena about where to search for other datasets, and how to work with them
 * Peer review from Ralf
 
@@ -105,3 +105,9 @@ Feedback from Ralf that I was missing:
 ```
 
 Full issue is [here](https://github.com/RowinRuizendaal/functional-programming/issues/3)
+
+###### **39-10-2020 - PeerReview**
+
+* Got an explanation of the D3 basics where Laurens showed us how D3 works and how to make custom visualizations.
+* Added an extra dataset to my code where the price per hour is calculated
+* Got feedback from the teachers
