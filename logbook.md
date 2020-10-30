@@ -106,7 +106,7 @@ Feedback from Ralf that I was missing:
 
 Full issue is [here](https://github.com/RowinRuizendaal/functional-programming/issues/3)
 
-###### **39-10-2020 - PeerReview**
+###### **30-10-2020 - PeerReview**
 
 * Got an explanation of the D3 basics where Laurens showed us how D3 works and how to make custom visualizations.
 * Added an extra dataset to my code where the price per hour is calculated
