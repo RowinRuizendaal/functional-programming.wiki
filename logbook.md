@@ -105,3 +105,34 @@ Feedback from Ralf that I was missing:
 ```
 
 Full issue is [here](https://github.com/RowinRuizendaal/functional-programming/issues/3)
+
+
+###### **29-10-2020 - Feedback from teacher**
+
+* Got feedback from the teacher(s) on my code and on my repo:
+
+```js
+Hoe zou je evt je visualisatie vorm willen geven?
+
+gevorderd tot expert, past automatisch toffe standaarden
+toe in code + structuur/github
+
+```
+
+I forgot to add a sketch of my application at my wiki, so that is why that one was missing (•_•)
+
+
+###### **02-10-2020 - beginning with D3**
+
+* started with D3 tutorial from Curran Kelleher
+
+* started to make a map with D3
+
+* Sjoerd was asking me to look with hes map and to find some bugs, I insisted with this because our concept is almost the same, we couldnt figure out what was causing the issue so we decided to have a look at the next day.
+
+
+###### **03-10-2020 - Interactive D3 map**
+
+* Sjoerd and I decided to get help from Gijs, we were in a call for about 1.5 hours when we finally figured out what was causing the zoom function to not work, after all it seemed like we were using a wrong version of D3.... (╯°□°）╯︵ ┻━┻) (shit happens)
+
+* So now we have a clickable/zoomable map I decided to go back to the drawing board to extend of sketch of want I want
