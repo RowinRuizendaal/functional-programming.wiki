@@ -106,7 +106,6 @@ Feedback from Ralf that I was missing:
 
 Full issue is [here](https://github.com/RowinRuizendaal/functional-programming/issues/3)
 
-
 ###### **29-10-2020 - Feedback from teacher**
 
 * Got feedback from the teacher(s) on my code and on my repo:
@@ -136,3 +135,11 @@ I forgot to add a sketch of my application at my wiki, so that is why that one w
 * Sjoerd and I decided to get help from Gijs, we were in a call for about 1.5 hours when we finally figured out what was causing the zoom function to not work, after all it seemed like we were using a wrong version of D3.... (╯°□°）╯︵ ┻━┻) (shit happens)
 
 * So now we have a clickable/zoomable map I decided to go back to the drawing board to extend of sketch of want I want
+
+![d3-map](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/D3-map.png)
+
+d3 map normal
+
+![d3-map-zoom-in](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/d3-zoom-in.png)
+
+d3 map zoomed in when the user clicks on a region
