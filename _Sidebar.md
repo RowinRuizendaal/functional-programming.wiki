@@ -10,6 +10,9 @@
 * 📈 [RDW dataset](https://github.com/RowinRuizendaal/functional-programming/wiki/RDW-dataset) 
 * 🔧 [Transform data](https://github.com/RowinRuizendaal/functional-programming/wiki/transform-data)
 
+ ### **D3**
+* 📊 [D3](https://github.com/RowinRuizendaal/functional-programming/wiki/D3)
+
  ### **Logbook**
 * 📔 [Logbook](https://github.com/RowinRuizendaal/functional-programming/wiki/logbook)
 
