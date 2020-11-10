@@ -92,7 +92,7 @@ After I got this feedback, I changed my work based on the provided feedback, I m
 
 ###### **29-10-2020 - PeerReview**
 
-* Got a guest lecture from Serena, about data that is being processed at the Volkskrant and how to make the vizualisations with a sort of python
+* Got a guest lecture from Serena, about data that is being processed at the Volkskrant and how to make the visualizations with a sort of python
 * Got some tips from Serena about where to search for other datasets, and how to work with them
 * Peer review from Ralf
 
@@ -127,14 +127,14 @@ I forgot to add a sketch of my application at my wiki, so that is why that one w
 
 * started to make a map with D3
 
-* Sjoerd was asking me to look with hes map and to find some bugs, I insisted with this because our concept is almost the same, we couldnt figure out what was causing the issue so we decided to have a look at the next day.
+* Sjoerd was asking me to look with his map and to find some bugs, I insisted on this because our concept is almost the same, we couldn't figure out what was causing the issue so we decided to have a look the next day.
 
 
 ###### **03-10-2020 - Interactive D3 map**
 
-* Sjoerd and I decided to get help from Gijs, we were in a call for about 1.5 hours when we finally figured out what was causing the zoom function to not work, after all it seemed like we were using a wrong version of D3.... (╯°□°）╯︵ ┻━┻) (shit happens)
+* Sjoerd and I decided to get help from Gijs, we were in a call for about 1.5 hours when we finally figured out what was causing the zoom function to not work, after all, it seemed like we were using a wrong version of D3.... (╯°□°）╯︵ ┻━┻) (shit happens)
 
-* So now we have a clickable/zoomable map I decided to go back to the drawing board to extend of sketch of want I want
+* So now we have a clickable/zoomable map I decided to go back to the drawing board to extend the sketch of want I want
 
 ![d3-map](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/D3-map.png)
 
@@ -146,16 +146,16 @@ d3 map zoomed in when the user clicks on a region
 
 ###### **04-10-2020 - D3 in depth**
 
-Today I've been watching some Curran videos on youtube to understand the basics of D3, besides that I've made a new chapter into my wiki with the usage of D3.
+Today I've been watching some Curran videos on youtube to understand the basics of D3, besides that, I've made a new chapter into my wiki with the usage of D3.
 
 ###### **05-10-2020 - Feedback**
 
-Today I had a talk with Serena from the Volkskrant, she mentioned that I had a luxory problem, I had plenty of ideas which caused my vision for one specific theme, her feedback was very important because of her she gave me a new insight and a theme.
+Today I had a talk with Serena from the Volkskrant, she mentioned that I had a luxury problem, I had plenty of ideas which caused my vision for one specific theme, her feedback was very important because of her she gave me a new insight and a theme.
 
 ###### **06-10-2020 - Feedback, working on visualisation**
 
-Today i've had a talk with Laurens talking about my code and visualisation, I was asking Laurens for some specific D3 parts, one of the part is where some browsers are not showing the dots on the map, but after some refreshes they appear on the map, Laurens couldn't really gave me a awnser of why this was happening but he suggested to have a look at the code step by step. Unfortunality I could not find the bug, I thought I fixed it by using a diffrent JSON hosting platform which seemed to be faster, but the website was down the next day (╯°□°）╯︵ ┻━┻)
+Today I've had a talk with Laurens talking about my code and visualization, I was asking Laurens for some specific D3 parts, one of the parts is where some browsers are not showing the dots on the map, but after some refreshes, they appear on the map, Laurens couldn't really give me an answer of why this was happening but he suggested to have a look at the code step by step. Unfortunately, I could not find the bug, I thought I fixed it by using a different JSON hosting platform which seemed to be faster, but the website was down the next day (╯°□°）╯︵ ┻━┻)
 
 ###### **09-10-2020 - Feedback, working on visualisation**
 
-Today I started to make, my visualistaion more looks and style, with hovering tooltips and click event, also I've managed to make a dropdown with specific values of my dataset, this took me longer then expected because of a select D3 problem which I encountered.
+Today I started to make, my visualization more looks and style, with hovering tooltips and click event, also I've managed to make a dropdown with specific values of my dataset, this took me longer than expected because of a select D3 problem which I encountered.
