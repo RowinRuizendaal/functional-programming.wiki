@@ -143,3 +143,19 @@ d3 map normal
 ![d3-map-zoom-in](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/d3-zoom-in.png)
 
 d3 map zoomed in when the user clicks on a region
+
+###### **04-10-2020 - D3 in depth**
+
+Today I've been watching some Curran videos on youtube to understand the basics of D3, besides that I've made a new chapter into my wiki with the usage of D3.
+
+###### **05-10-2020 - Feedback**
+
+Today I had a talk with Serena from the Volkskrant, she mentioned that I had a luxory problem, I had plenty of ideas which caused my vision for one specific theme, her feedback was very important because of her she gave me a new insight and a theme.
+
+###### **06-10-2020 - Feedback, working on visualisation**
+
+Today i've had a talk with Laurens talking about my code and visualisation, I was asking Laurens for some specific D3 parts, one of the part is where some browsers are not showing the dots on the map, but after some refreshes they appear on the map, Laurens couldn't really gave me a awnser of why this was happening but he suggested to have a look at the code step by step. Unfortunality I could not find the bug, I thought I fixed it by using a diffrent JSON hosting platform which seemed to be faster, but the website was down the next day (╯°□°）╯︵ ┻━┻)
+
+###### **09-10-2020 - Feedback, working on visualisation**
+
+Today I started to make, my visualistaion more looks and style, with hovering tooltips and click event, also I've managed to make a dropdown with specific values of my dataset, this took me longer then expected because of a select D3 problem which I encountered.
